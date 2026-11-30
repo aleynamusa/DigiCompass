@@ -29,6 +29,7 @@ services:
       BUCKET_NAME: digicompassip
       AWS_S3_ENDPOINT: http://minio:9000
       AWS_S3_PUBLIC_ENDPOINT: http://localhost:9000
+      GOOGLE_MAPS_API_KEY: ${GOOGLE_MAPS_API_KEY}
 
     depends_on:
       db:
